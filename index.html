@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Babá Eletrônica — Oferta Especial</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#16a34a;--muted:#94a3b8}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial;background:linear-gradient(180deg,#071127 0%, #07162a 100%);color:#e6eef8;display:flex;align-items:center;justify-content:center;padding:24px}
+    .wrap{width:100%;max-width:720px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:18px;box-shadow:0 8px 30px rgba(2,6,23,0.6);overflow:hidden}
+    .top{display:flex;gap:16px;align-items:center}
+    .thumb{flex:0 0 160px;border-radius:10px;overflow:hidden;background:#071227}
+    .thumb img{display:block;width:100%;height:100%;object-fit:cover}
+    .info{flex:1}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:8px 0;color:var(--muted)}
+    .price{margin-top:8px;font-size:22px;font-weight:700;color:var(--accent)}
+    .features{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+    .feat{background:rgba(255,255,255,0.02);padding:10px;border-radius:8px;font-size:13px}
+    .cta{display:flex;gap:10px;margin-top:12px}
+    .btn{flex:1;padding:12px;border-radius:10px;text-align:center;text-decoration:none;font-weight:700}
+    .buy{background:linear-gradient(90deg,var(--accent),#10b981);color:#042117}
+    .info-btn{background:transparent;border:1px solid rgba(255,255,255,0.06);color:inherit}
+    .specs{margin-top:14px;color:var(--muted);font-size:13px}
+    footer{margin-top:16px;text-align:center;font-size:12px;color:#7b8aa3}
+    @media (max-width:520px){.top{flex-direction:column}.thumb{width:100%;height:260px}.features{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="top">
+        <div class="thumb">
+          <!-- Usando a imagem enviada pelo usuário -->
+          <img src="https://down-br.img.susercontent.com/file/br-11134207-7r98o-mbp3b4xunwpl9b@resize_w900_nl.webp" alt="Babá Eletrônica" />
+        </div>
+        <div class="info">
+          <h1>Babá Eletrônica — Monitor de Bebê com Câmera</h1>
+          <p class="lead">Som nítido, vídeo em tempo real e alertas de movimento — ideal para segurança e tranquilidade dos pais.</p>
+          <div class="price">R$ 99,00 <span style="font-size:13px;color:var(--muted);font-weight:500">(oferta por tempo limitado)</span></div>
+          <div class="features">
+            <div class="feat">✔ Vídeo Full HD</div>
+            <div class="feat">✔ Visão noturna automática</div>
+            <div class="feat">✔ Comunicação bidirecional</div>
+            <div class="feat">✔ Alcance até 300m</div>
+          </div>
+          <div class="cta">
+            <!-- Botão de compra direcionando para o link da loja (mesmo link enviado) -->
+            <a class="btn buy" href="https://s.shopee.com.br/1Vrrfxxy81" target="_blank" rel="noopener">Comprar Agora</a>
+            <a class="btn info-btn" href="#detalhes">Ver Detalhes</a>
+          </div>
+        </div>
+      </div>
+
+      <div id="detalhes" class="specs">
+        <h3 style="margin:8px 0 6px 0;color:#dff3e6">Especificações</h3>
+        <ul>
+          <li>Resolução de vídeo: 1080p</li>
+          <li>Conexão: Wi‑Fi 2.4GHz</li>
+          <li>Alimentação: Adaptador 5V / 2A</li>
+          <li>Recursos extras: Monitoramento remoto via app, gravação em nuvem (opcional)</li>
+        </ul>
+
+        <p style="margin-top:8px;color:var(--muted)">Precisa que eu personalize preço, texto ou o link do botão para sua página de afiliado? Posso ajustar o design, cores e incluir selo de garantia.</p>
+
+      </div>
+
+      <footer>© 2025 — Oferta válida enquanto durarem os estoques</footer>
+    </div>
+  </div>
+</body>
+</html>
